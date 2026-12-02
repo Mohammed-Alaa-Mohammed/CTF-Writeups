@@ -6,8 +6,11 @@ Author: Matrixhunter
 Platform: CyberTalents  
 Challenge Name: Wrong Token  
 Vulnerability Type: CSRF Token Bypass via Type Juggling (PHP Loose Comparison)  
-Severity: High 
-CVSS Score: 8.5/10
+
+**Severity: High**
+
+****CVSS Score: 8.5/10****
+
 Justification: The vulnerability allows bypassing CSRF protection via Type Juggling, leading to unauthorized access to sensitive information (Confidentiality Impact: High) with low attack complexity.
 Flag: dkjfhsdkhfr43r34r3
 
