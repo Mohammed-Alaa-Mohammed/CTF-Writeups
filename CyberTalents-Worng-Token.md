@@ -26,8 +26,20 @@ The application uses a CSRF token to protect the view_flag action. However, the 
 Send the request. The server responds with 200 OK and reveals the flag.
 
 📸 Evidence
-
-<img width="1280" height="960" alt="EndPoint" src="https://github.com/user-attachments/assets/5065f0b1-651b-4eef-913d-1e621eb4a18b" />
+<div align="center">
+  <img
+    src="https://github.com/user-attachments/assets/45043e0f-8992-4e8d-a666-d61ea7715a10"
+    alt="Project Banner"
+    width="100%"
+    style="
+      border-radius: 18px;
+      border: 1px solid #30363d;
+      box-shadow: 0 8px 25px rgba(0, 0, 0, 0.25);
+      display: block;
+      margin: 20px auto;
+    "
+  />
+</div>
 
 
 🔍 Root Cause
